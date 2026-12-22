@@ -22,7 +22,6 @@ cp .env.example .env
 
 Get free API keys:
 - OpenAI: https://platform.openai.com/api-keys
-- Tavily: https://app.tavily.com (free tier available)
 
 ## Run
 
